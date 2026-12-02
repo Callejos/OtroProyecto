@@ -29,8 +29,6 @@ plugins:
 nav:
   - Inicio: index.md
   - Referencia: referencia.md
-  - name: Medir la cobertura de docstrings
-    run: interrogate -c pyproject.toml ejercicio_solucion.py main.py
     
   # Permite dibujar diagramas Mermaid dentro de bloques ```mermaid
 markdown_extensions:
